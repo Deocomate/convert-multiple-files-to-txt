@@ -1,3 +1,3 @@
-.vscode/
-.vscode
-/.vscode
+
+# Build output, dependencies and editor files
+.idea/
